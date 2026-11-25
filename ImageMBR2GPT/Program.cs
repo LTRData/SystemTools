@@ -130,7 +130,7 @@ ImageMBR2GPT [--gpt | --mbr] imagefile1 [imagefile2 ...]
                     active = ", active";
                 }
 
-                Console.WriteLine($"Partition {i}, {p.TypeAsString}, offset sector {p.FirstSector}, number of sectors {p.SectorCount} ({SizeFormatting.FormatBytes(p.SectorCount * geometry.BytesPerSector)}){active}");
+                Console.WriteLine($"Partition {i}, {p.TypeAsString}, offset sector {p.FirstSector:N0}, number of sectors {p.SectorCount:N0} ({SizeFormatting.FormatBytes(p.SectorCount * geometry.BytesPerSector)}){active}");
             }
 
             if (targetLayout == TargetLayout.None)
@@ -165,7 +165,7 @@ ImageMBR2GPT [--gpt | --mbr] imagefile1 [imagefile2 ...]
 
             foreach (var (i, p) in extents)
             {
-                Console.WriteLine($"Creating partition {i}, offset sector {p.FirstSector}, number of sectors {p.SectorCount}");
+                Console.WriteLine($"Creating partition {i}, offset sector {p.FirstSector:N0}, number of sectors {p.SectorCount:N0}");
 
                 if (new_table is GuidPartitionTable guid_table)
                 {
