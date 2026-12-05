@@ -132,3 +132,9 @@ not wait for a future process or window to appear. On success, waitps returns
 the number of selected processes observed to have exited, so a positive exit
 code is expected. With `-a`, waitwin returns the zero-based index of the signaled
 wait handle; otherwise its normal result is zero.
+
+## License
+
+Original source code and documentation by LTR Data are licensed under the [MIT License](LICENSE). Existing copyright notices remain applicable. Third-party code, assets, binaries and dependencies are not relicensed by this grant and retain their own terms.
+
+`RecentCleanup/Interop.IWshRuntimeLibrary.dll` is a generated managed COM interop assembly, produced using .NET Framework COM interop tooling and checked in intentionally so that both .NET Framework and modern .NET builds can reference it without regenerating the import assembly. It is not the implementation of Windows Script Host. The corresponding Windows COM components must be available at runtime. The MIT grant for the original project code does not change the terms applicable to imported type information, the underlying COM components or other third-party dependencies.
