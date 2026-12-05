@@ -132,3 +132,9 @@ not wait for a future process or window to appear. On success, waitps returns
 the number of selected processes observed to have exited, so a positive exit
 code is expected. With `-a`, waitwin returns the zero-based index of the signaled
 wait handle; otherwise its normal result is zero.
+
+## License
+
+Original source code and documentation by LTR Data are licensed under the [MIT License](LICENSE). Existing copyright notices remain applicable. Third-party code, assets, binaries and dependencies are not relicensed by this grant and retain their own terms.
+
+The bundled `RecentCleanup/Interop.IWshRuntimeLibrary.dll` is excluded from the new MIT grant. Its provenance and redistribution terms have not been independently verified. The referenced COM components and all other third-party dependencies remain subject to their own terms.
