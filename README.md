@@ -4,6 +4,8 @@ A collection of .NET utilities from LTR Data for system inspection, disk-image
 operations, networking, process/window waits, and Windows session automation.
 Each tool is a separate executable project.
 
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Tools
 
 | Tool | Purpose | Platform and requirements |
