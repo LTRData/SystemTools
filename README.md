@@ -62,7 +62,9 @@ references alone does not install the driver. Many package references use
 floating versions (`*` or a version range), so dependency resolution can change
 between restores.
 
-There is currently no test project or CI workflow in this repository.
+There is currently no test project or build/test CI workflow in this repository.
+A [documentation-maintenance workflow](.github/workflows/docs-maintenance.md)
+audits the root documentation and can propose documentation-only pull requests.
 
 ## Usage examples
 
