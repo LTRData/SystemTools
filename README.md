@@ -29,7 +29,7 @@ ODBC Dataviewer has moved to
 
 ## Build and run
 
-Use a .NET 10 SDK for the current .NET 10 targets. For example:
+Use an SDK supporting the declared .NET 11 targets. The examples select .NET 10:
 
 ```sh
 git clone https://github.com/LTRData/SystemTools.git
@@ -38,12 +38,12 @@ dotnet build ipcalc/ipcalc.csproj -c Release -f net10.0
 dotnet Release/net10.0/ipcalc.dll 192.0.2.25/24
 ```
 
-All projects except AppxActivate and PowerShellFs declare .NET 8, 9, and 10
+All projects except AppxActivate and PowerShellFs declare .NET 10 and 11
 targets. SessionPowerSaver and waitwin use the corresponding
-`net8.0-windows`, `net9.0-windows`, and `net10.0-windows` names.
+`net10.0-windows` and `net11.0-windows` names.
 AppxActivate targets `net46` only; PowerShellFs targets `net48` only.
-Most other tools also retain .NET Framework targets, and ipcalc additionally
-declares `netstandard2.1`. Check each project file for its exact target list.
+Most other tools also retain .NET Framework targets, and ipcalc and GetProductKey
+additionally declare `netstandard2.1`. Check each project file for its exact target list.
 
 Build individual projects with `-f` to select a declared framework. Windows
 tools require Windows at runtime even when their framework name has no
