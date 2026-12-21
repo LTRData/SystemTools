@@ -1,6 +1,6 @@
 # Building and verifying SystemTools
 
-Use the .NET 10 SDK and an IDE/MSBuild supporting SystemTools.slnx. All projects except AppxActivate (net46) and PowerShellFs (net48) declare .NET 8/9/10; SessionPowerSaver and waitwin use Windows-specific targets. Many also retain .NET Framework; ipcalc declares netstandard2.1, a compatibility target rather than a runtime. Inspect each project for its exact list. Install the necessary reference assemblies, Windows desktop components and runtime.
+Use an SDK supporting the declared .NET 11 targets and an IDE/MSBuild supporting SystemTools.slnx. All projects except AppxActivate (net46) and PowerShellFs (net48) declare .NET 10/11; SessionPowerSaver and waitwin use Windows-specific targets. Many also retain .NET Framework; ipcalc and GetProductKey declare netstandard2.1, a compatibility target rather than a runtime. Inspect each project for its exact list. Install the necessary reference assemblies, Windows desktop components and runtime.
 
 ```sh
 dotnet build ipcalc/ipcalc.csproj -c Release -f net10.0
